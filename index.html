@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Özgeçmiş</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="theme-toggle">
+        <button id="toggleTheme">🌙 / ☀️</button>
+    </div>
+
+    <main class="cv-container">
+
+        <!-- Fotoğraf alanı -->
+        <div class="photo-container">
+            <img src="images\IMG_2911.JPG" alt="Pınar Çağla Kurt" class="photo" />
+        </div>
+
+        <header>
+            <h1>Pınar Çağla Kurt</h1>
+            <p>Öğrenci • Kütahya, Türkiye • pinarcaglakurt24@gmail.com • 05384142424</p>
+        </header>
+
+        <div class="social-buttons">
+            <a href="https://github.com/pinarcagla" target="_blank" class="social-button">
+                <img src="images/github.png" alt="GitHub">
+            </a>
+            <a href="https://linkedin.com/in/pınar-çağla-kurt-774527296" target="_blank" class="social-button">
+                <img src="images/linkedin.png" alt="LinkedIn">
+            </a>
+        </div>
+
+
+        <section>
+            <h2>Hakkımda</h2>
+            <div class="item">
+                <p>Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Yazılım geliştirme,
+                    özellikle web uygulamalari, IoT sistemleri ve veritabanı yönetimi
+                    konularına ilgi duyuyorum. </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Deneyim</h2>
+            <div class="item">
+                <h3>Bilişim Teknolojileri Kurumu – Yazılım Stajyeri</h3>
+                <span>30.06.2025 - 11.08.2025</span>
+                <p>React,kullanarak bir Call Center uygulaması geliştirdim.FullStack olarak da görev yönetimi
+                    uygululaması geliştirdim.</p>
+                <h3>
+                    Bilgisayar ve Bilişim Topluluğu– Sponsorluk</h3>
+                <span>2021 -devam ediyor.. </span>
+                <p>Ekiple beraber Hackathon ve Gamejamlerin de dahil olduğu etkinliklerin organizasyonunda
+                    bulundum</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Eğitim</h2>
+            <div class="item">
+                <h3>Bilgisayar Mühendisliği – Kütahya Dumlupınar Üniversitesi</h3>
+                <span>2020 - 2026</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Yetenekler</h2>
+            <ul class="skills">
+                <li>React</li>
+                <li>Java</li>
+                <li>Arduino</li>
+                <li>Flutter</li>
+                <li>Git</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Sertifikalar</h2>
+            <div class="item">
+                <h3>Uygulamalı Makine Öğrenmesi</h3>
+                <span>BTK Akademi – Kaggle, 2025</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Diller</h2>
+            <ul class="skills">
+                <li>İngilizce – İleri Seviye</li>
+                <li>Rusça – Başlangıç</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script>
+        const toggleButton = document.getElementById('toggleTheme');
+        toggleButton.onclick = () => {
+            const html = document.documentElement;
+            html.dataset.theme = html.dataset.theme === 'light' ? 'dark' : 'light';
+        };
+    </script>
+</body>
+
+</html>
